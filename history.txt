@@ -1,0 +1,37 @@
+  378  mkdir lab 9
+  379  cd lab 9
+  380  mkdir lab9
+  381  cd lab9
+  382  git clone
+  383  git clone git@github.com:Osama-KA/Lab9.git
+  384  git branch
+  385  ls
+  386  cd Lab9/
+  387  git branch
+  388  git status
+  389  nano validate-data.sh
+  390  bash validate-data.sh "Pearse Mccarthy" "093399333"
+  391  nano validate-data.sh
+  392  bash validate-data.sh "Pearse Mccarthy" "093399333"
+  393  bash validate-data.sh "Pearse Mccsssssarthy" "093399333"
+  394  bash validate-data.sh "Pearse Mchy" "093399334444443"
+  395  bash validate-data.sh "Pearse Mchy" "093399"
+  396  mkdir -p .github/workflows
+  397  nano .github/workflows/basictests.yml
+  398  git add .
+  399  git commit -m "add script and workflow"
+  400  git push
+  401  nano .github/workflows/basictests.yml
+  402  git add .
+  403  git commit -m "add script and workflo"
+  404  git push
+  405  git branch test
+  406  git switch test
+  407  git status
+  408  nano validate-data.sh
+  409  git add .
+  410  git commit -m "mac inc"
+  411  git push -u origin test
+  412  nano .github/workflows/basictests.yml
+  413  history > history.txt
+  414  nano history.txt
